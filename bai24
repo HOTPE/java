@@ -1,0 +1,26 @@
+import java.util.ArrayList;
+import java.util.Scanner;
+
+public class Main{
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        ArrayList<String> foods = new ArrayList<>();
+        int numberoffood;
+        System.out.println("Enter the # of food you would like: ");
+        numberoffood = scanner.nextInt();
+        scanner.nextLine();
+        for(int i = 1; i <= numberoffood; i++)
+        {
+            System.out.println("Enter the number "+ i +" of food");
+            String food = scanner.nextLine();
+            foods.add(food);
+        }
+        foods.add("lemon");
+        foods.remove(1);
+        foods.set(0,"waterlemon");
+        System.out.println(foods);
+
+    }
+}
+
+
