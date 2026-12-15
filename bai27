@@ -1,0 +1,22 @@
+import java.io.*;
+import java.util.ArrayList;
+import java.util.InputMismatchException;
+import java.util.Scanner;
+
+public class Main{
+    public static void main(String[] args) {
+        try(BufferedReader reader = new BufferedReader(new FileReader("test.txt"))){
+            String line;
+            while((line = reader.readLine()) != null){
+                System.out.println(line);
+            }
+        }catch(FileNotFoundException e){
+            System.out.println("Could not locate file");
+        }catch(IOException e){
+            System.out.println("Something went wrong!");
+        }
+
+    }
+}
+
+
